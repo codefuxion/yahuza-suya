@@ -1,0 +1,1038 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#130b08">
+<meta name="description" content="Yahuza Suya Spot - Fresh, hot and delicious Nigerian suya. Order your favourite grilled meat and get it delivered.">
+<title>Yahuza Suya Spot | Fresh, Hot & Ready</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --bg:#100a07;
+  --surface:#1c120e;
+  --surface2:#261711;
+  --orange:#ff6a00;
+  --red:#e63d17;
+  --gold:#ffb347;
+  --white:#fffaf5;
+  --muted:#b6a49a;
+  --green:#25d366;
+  --border:rgba(255,255,255,.09);
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:var(--bg);
+  color:var(--white);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
+}
+button,input,textarea {font:inherit}
+button {cursor:pointer}
+a {color:inherit;text-decoration:none}
+.container {width:min(1160px,92%);margin:auto}
+
+/* HEADER */
+header {
+  position:absolute;
+  z-index:10;
+  width:100%;
+  top:0;
+  left:0;
+  padding:20px 0;
+}
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo {
+  display:flex;
+  align-items:center;
+  gap:11px;
+}
+.logo-icon {
+  width:43px;height:43px;
+  border-radius:13px;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--orange),var(--red));
+  color:white;font-size:20px;
+}
+.logo-text strong {
+  display:block;
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:.4px;
+}
+.logo-text span {
+  display:block;
+  font-size:9px;
+  color:var(--gold);
+  letter-spacing:3px;
+  margin-top:2px;
+}
+.nav-contact {
+  display:flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.09);
+  border:1px solid var(--border);
+  padding:10px 15px;
+  border-radius:30px;
+  font-size:12px;font-weight:700;
+}
+
+/* HERO */
+.hero {
+  min-height:590px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(13,7,4,.97) 0%,rgba(13,7,4,.83) 45%,rgba(13,7,4,.25) 100%),
+    linear-gradient(0deg,var(--bg),transparent 25%),
+    url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+.hero-content {
+  padding-top:100px;
+  padding-bottom:65px;
+  max-width:650px;
+  position:relative;
+  z-index:2;
+}
+.eyebrow {
+  display:inline-flex;align-items:center;gap:9px;
+  color:var(--gold);
+  font-size:11px;font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:23px;
+}
+.eyebrow:before {
+  content:"";width:28px;height:2px;background:var(--orange);
+}
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(43px,8vw,76px);
+  line-height:1.08;
+  font-weight:900;
+  margin-bottom:18px;
+}
+.hero h1 span {
+  color:var(--orange);
+}
+.hero p {
+  color:#e0d0c5;
+  font-size:15px;
+  line-height:1.9;
+  max-width:460px;
+  margin-bottom:29px;
+}
+.hero-buttons {display:flex;gap:12px;flex-wrap:wrap}
+.btn {
+  border:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:15px 23px;
+  border-radius:9px;
+  font-size:13px;
+  font-weight:800;
+  transition:.2s;
+}
+.btn-primary {
+  color:white;
+  background:linear-gradient(135deg,var(--orange),var(--red));
+  box-shadow:0 8px 25px rgba(255,90,0,.22);
+}
+.btn-primary:hover {transform:translateY(-3px);filter:brightness(1.1)}
+.btn-outline {
+  border:1px solid rgba(255,255,255,.3);
+  color:white;background:rgba(255,255,255,.06);
+}
+.hero-trust {
+  display:flex;gap:23px;flex-wrap:wrap;
+  margin-top:37px;
+  color:#e2d0c5;font-size:11px;
+}
+.hero-trust span {display:flex;align-items:center;gap:7px}
+.hero-trust i {color:var(--gold)}
+
+/* FEATURES */
+.features {
+  background:#190f0b;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.feature-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:22px 0;
+  gap:15px;
+}
+.feature {
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;
+}
+.feature i {color:var(--orange);font-size:20px}
+.feature strong {display:block;font-size:12px}
+.feature small {display:block;color:var(--muted);font-size:10px;margin-top:3px}
+
+/* MENU */
+.menu-section {padding:75px 0 125px}
+.section-heading {text-align:center;margin-bottom:35px}
+.section-heading .eyebrow {justify-content:center;margin-bottom:12px}
+.section-heading h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(31px,5vw,44px);
+  margin-bottom:10px;
+}
+.section-heading p {font-size:13px;color:var(--muted)}
+.menu-tools {
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;margin-bottom:23px;flex-wrap:wrap;
+}
+.menu-count {font-size:12px;color:var(--muted)}
+.menu-search {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:11px 14px;
+  color:white;
+  outline:none;
+  width:230px;
+  font-size:12px;
+}
+.menu-search:focus {border-color:var(--orange)}
+.menu-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:19px;
+}
+.food-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  transition:.25s;
+}
+.food-card:hover {
+  transform:translateY(-5px);
+  border-color:rgba(255,106,0,.45);
+}
+.food-image {
+  position:relative;
+  height:190px;
+  overflow:hidden;
+  background:#302018;
+}
+.food-image img {
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .4s;
+}
+.food-card:hover .food-image img {transform:scale(1.06)}
+.food-tag {
+  position:absolute;top:12px;left:12px;
+  background:rgba(15,8,5,.85);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:20px;padding:6px 10px;
+  font-size:9px;font-weight:800;color:var(--gold);
+  text-transform:uppercase;letter-spacing:1px;
+}
+.food-info {padding:16px}
+.food-info h3 {font-size:15px;font-weight:800;margin-bottom:7px}
+.food-info p {font-size:10px;color:var(--muted);min-height:30px;line-height:1.6}
+.food-bottom {
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:15px;
+}
+.price {font-size:17px;font-weight:800;color:var(--gold)}
+.price small {font-size:9px;color:var(--muted);font-weight:500}
+.qty-control {
+  display:flex;align-items:center;gap:12px;
+  background:#100a07;border:1px solid var(--border);
+  padding:5px 8px;border-radius:8px;
+}
+.qty-control button {
+  width:24px;height:24px;border:0;border-radius:6px;
+  background:#382016;color:white;font-weight:900;
+}
+.qty-control button:hover {background:var(--orange)}
+.qty-control span {font-size:12px;font-weight:800;min-width:10px;text-align:center}
+.add-btn {
+  margin-top:13px;width:100%;border:0;
+  padding:12px;border-radius:8px;
+  background:linear-gradient(135deg,var(--orange),var(--red));
+  color:white;font-weight:800;font-size:11px;
+  text-transform:uppercase;letter-spacing:.5px;
+}
+.add-btn:hover {filter:brightness(1.12)}
+.no-results {
+  display:none;text-align:center;padding:40px;
+  color:var(--muted);grid-column:1/-1;
+}
+
+/* PROMO */
+.promo {
+  margin:0 auto 75px;
+  border:1px solid rgba(255,106,0,.25);
+  background:linear-gradient(110deg,#32180d,#1c100b);
+  border-radius:18px;padding:30px;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:20px;
+}
+.promo h3 {font-family:'Playfair Display',serif;font-size:25px;margin-bottom:7px}
+.promo p {font-size:12px;color:var(--muted)}
+.promo i {font-size:44px;color:var(--orange);opacity:.8}
+
+/* FOOTER */
+footer {
+  background:#090605;
+  border-top:1px solid var(--border);
+  padding:35px 0 105px;
+}
+.footer-inner {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;flex-wrap:wrap;
+}
+.footer-inner p {font-size:11px;color:var(--muted);line-height:2}
+.footer-inner strong {color:white}
+.footer-fresh {color:var(--gold)!important;font-weight:800}
+
+/* STICKY CART */
+.cart-bar {
+  position:fixed;
+  bottom:15px;left:50%;
+  transform:translateX(-50%);
+  width:min(560px,calc(100% - 25px));
+  z-index:30;
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:13px;
+  background:linear-gradient(110deg,#f45b00,#c92c12);
+  box-shadow:0 8px 35px rgba(0,0,0,.55);
+  color:white;
+  display:flex;justify-content:space-between;
+  align-items:center;padding:13px 17px;
+  cursor:pointer;
+}
+.cart-left {display:flex;align-items:center;gap:12px}
+.cart-icon {
+  width:37px;height:37px;border-radius:9px;
+  background:rgba(0,0,0,.2);
+  display:grid;place-items:center;font-size:16px;
+}
+.cart-left strong {display:block;font-size:12px}
+.cart-left small {display:block;font-size:10px;opacity:.85;margin-top:3px}
+.cart-total {font-size:15px;font-weight:900}
+.cart-open {font-size:11px;font-weight:800;display:flex;gap:8px;align-items:center}
+
+/* MODAL */
+.overlay {
+  position:fixed;inset:0;
+  background:rgba(0,0,0,.78);
+  z-index:50;
+  display:none;
+  align-items:flex-end;
+  justify-content:center;
+  backdrop-filter:blur(4px);
+}
+.overlay.show {display:flex}
+.drawer {
+  width:min(600px,100%);
+  max-height:92dvh;
+  overflow-y:auto;
+  background:#170e0a;
+  border:1px solid var(--border);
+  border-radius:20px 20px 0 0;
+  padding:22px;
+  animation:slideUp .25s ease;
+}
+@keyframes slideUp {
+  from {transform:translateY(50px);opacity:0}
+  to {transform:translateY(0);opacity:1}
+}
+.drawer-head {
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;
+}
+.drawer-head h2 {font-family:'Playfair Display',serif;font-size:24px}
+.close-btn {
+  border:0;background:#302019;color:white;
+  width:34px;height:34px;border-radius:50%;
+}
+.empty-cart {
+  text-align:center;padding:30px 10px;color:var(--muted);
+}
+.empty-cart i {font-size:35px;color:var(--orange);margin-bottom:12px}
+.empty-cart p {font-size:13px;margin-top:8px}
+.cart-items {display:flex;flex-direction:column;gap:12px}
+.cart-item {
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:13px;
+  background:var(--surface);border-radius:10px;
+}
+.cart-item h4 {font-size:12px;margin-bottom:4px}
+.cart-item small {color:var(--muted);font-size:10px}
+.cart-item-right {display:flex;align-items:center;gap:10px}
+.cart-item-right strong {font-size:12px;color:var(--gold)}
+.cart-item-right button {
+  background:#3a2016;color:white;border:0;
+  width:24px;height:24px;border-radius:5px;
+}
+.summary {
+  border-top:1px solid var(--border);
+  margin-top:18px;padding-top:15px;
+}
+.summary-line {
+  display:flex;justify-content:space-between;
+  font-size:12px;color:#d1c0b6;margin-bottom:12px;
+}
+.summary-line.service {color:var(--gold)}
+.summary-line.total {
+  color:white;font-size:17px;font-weight:900;
+  border-top:1px solid var(--border);
+  padding-top:14px;margin-top:14px;
+}
+.form-title {
+  font-size:15px;font-weight:800;margin:23px 0 13px;
+}
+.form-group {margin-bottom:13px}
+.form-group label {
+  display:block;font-size:11px;
+  color:#d8c5b9;margin-bottom:7px;font-weight:700;
+}
+.form-group input,.form-group textarea {
+  width:100%;background:#241610;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:8px;padding:13px;
+  color:white;font-size:12px;outline:none;
+}
+.form-group input:focus,.form-group textarea:focus {
+  border-color:var(--orange);
+}
+.form-group textarea {resize:vertical;min-height:75px}
+.form-group input::placeholder,.form-group textarea::placeholder {color:#806e63}
+.checkout-btn {
+  width:100%;border:0;border-radius:9px;
+  padding:16px;background:#20b957;
+  color:white;font-size:13px;font-weight:900;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  margin-top:15px;
+}
+.checkout-btn:hover {background:#159c46}
+.checkout-note {
+  text-align:center;color:var(--muted);
+  font-size:10px;margin-top:12px;line-height:1.7;
+}
+.toast {
+  position:fixed;z-index:100;top:20px;left:50%;
+  transform:translate(-50%,-100px);
+  background:#25a75b;color:white;
+  padding:12px 19px;border-radius:9px;
+  font-size:12px;font-weight:800;
+  transition:.3s;white-space:nowrap;
+}
+.toast.show {transform:translate(-50%,0)}
+.whatsapp-float {
+  position:fixed;right:17px;bottom:92px;
+  width:48px;height:48px;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--green);color:white;
+  font-size:25px;z-index:25;
+  box-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+/* MOBILE */
+@media(max-width:760px) {
+  .hero {min-height:590px;background-position:60% center}
+  .hero-content {padding-top:125px}
+  .hero h1 {font-size:48px}
+  .hero p {font-size:13px}
+  .menu-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .food-image {height:145px}
+  .food-info {padding:11px}
+  .food-info h3 {font-size:12px}
+  .food-info p {font-size:9px;min-height:30px}
+  .price {font-size:14px}
+  .food-bottom {gap:5px;flex-wrap:wrap}
+  .qty-control {gap:7px;padding:4px}
+  .qty-control button {width:22px;height:22px}
+  .add-btn {font-size:9px;padding:11px 5px}
+  .feature-grid {gap:8px}
+  .feature {gap:7px}
+  .feature i {font-size:16px}
+  .feature strong {font-size:10px}
+  .feature small {font-size:8px}
+  .menu-section {padding:55px 0 100px}
+  .promo {padding:22px}
+  .promo h3 {font-size:20px}
+  .promo i {font-size:32px}
+}
+@media(max-width:380px) {
+  .hero h1 {font-size:41px}
+  .nav-contact {font-size:0;padding:12px}
+  .nav-contact i {font-size:17px}
+  .food-image {height:125px}
+}
+</style>
+</head>
+
+<body>
+  <div style="background:#ffcc00;color:#000;text-align:center;padding:8px;font-weight:900;font-size:12px">DEMO PREVIEW BY CODEFUXION - FULL VERSION UNLOCKS AFTER PAYMENT</div>
+
+<div class="toast" id="toast">Added to your order!</div>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">
+      <div class="logo-icon"><i class="fa-solid fa-fire"></i></div>
+      <div class="logo-text">
+        <strong>YAHUZA SUYA SPOT</strong>
+        <span>FRESH EVERYDAY</span>
+      </div>
+    </a>
+    <a href="https://wa.me/2348023532694" target="_blank" class="nav-contact">
+      <i class="fa-brands fa-whatsapp"></i> Contact Us
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Authentic Nigerian Suya</div>
+      <h1>YAHUZA<br>SUYA <span>SPOT</span></h1>
+      <p>Fresh, Hot & Ready. Enjoy deliciously grilled suya, juicy meat, spicy kilishi and your favourite Nigerian specials. Made fresh, served with love.</p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">
+          <i class="fa-solid fa-utensils"></i> Order Now
+        </a>
+        <a href="https://wa.me/2348023532694" target="_blank" class="btn btn-outline">
+          <i class="fa-brands fa-whatsapp"></i> Chat With Us
+        </a>
+      </div>
+
+      <div class="hero-trust">
+        <span><i class="fa-solid fa-fire"></i> Freshly Grilled</span>
+        <span><i class="fa-solid fa-pepper-hot"></i> Authentic Spice</span>
+        <span><i class="fa-solid fa-heart"></i> Made With Love</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container feature-grid">
+    <div class="feature">
+      <i class="fa-solid fa-fire-burner"></i>
+      <div><strong>Freshly Prepared</strong><small>Hot off the grill</small></div>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-basket-shopping"></i>
+      <div><strong>Easy Ordering</strong><small>Order from your phone</small></div>
+    </div>
+    <div class="feature">
+      <i class="fa-brands fa-whatsapp"></i>
+      <div><strong>WhatsApp Orders</strong><small>Direct to the owner</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Straight From The Grill</div>
+      <h2>Explore Our Menu</h2>
+      <p>Choose your favourites, add them to your order and enjoy!</p>
+    </div>
+
+    <div class="menu-tools">
+      <div class="menu-count">OUR MENU <span id="menuCount">09 ITEMS</span></div>
+      <input class="menu-search" id="search" type="search" placeholder="Search menu...">
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="promo">
+    <div>
+      <h3>Good Suya. Good Mood. 🔥</h3>
+      <p>Your favourite suya spot is just a few clicks away. Place your order today!</p>
+    </div>
+    <i class="fa-solid fa-pepper-hot"></i>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-fire"></i></div>
+        <div class="logo-text">
+          <strong>YAHUZA SUYA SPOT</strong>
+          <span>FRESH EVERYDAY</span>
+        </div>
+      </a>
+      <p style="margin-top:13px">
+        Order on WhatsApp: <strong>+234 802 353 2694</strong>
+      </p>
+    </div>
+    <p class="footer-fresh">FRESH EVERYDAY ❤️</p>
+    <p>© <span id="year"></span> Yahuza Suya Spot.</p>
+  </div>
+</footer>
+
+<!-- STICKY CART -->
+<div class="cart-bar" onclick="openCart()">
+  <div class="cart-left">
+    <div class="cart-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+    <div>
+      <strong>YOUR ORDER</strong>
+      <small id="cartCount">0 items added</small>
+    </div>
+  </div>
+  <div class="cart-open">
+    <span class="cart-total" id="cartTotal">₦0</span>
+    <span>VIEW CART <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/2348023532694" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- CART AND CHECKOUT DRAWER -->
+<div class="overlay" id="overlay" onclick="outsideClose(event)">
+  <div class="drawer">
+    <div class="drawer-head">
+      <h2><i class="fa-solid fa-bag-shopping" style="color:var(--orange)"></i> Your Order</h2>
+      <button class="close-btn" onclick="closeCart()" aria-label="Close cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="cartContents"></div>
+
+    <div id="checkoutArea">
+      <div class="form-title">Delivery Details</div>
+
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label for="customerName">YOUR FULL NAME *</label>
+          <input id="customerName" type="text" placeholder="Enter your name" required maxlength="80">
+        </div>
+
+        <div class="form-group">
+          <label for="customerPhone">PHONE NUMBER *</label>
+          <input id="customerPhone" type="tel" placeholder="e.g. 08012345678" required maxlength="20">
+        </div>
+
+        <div class="form-group">
+          <label for="customerAddress">DELIVERY ADDRESS *</label>
+          <textarea id="customerAddress" placeholder="Enter your complete delivery address" required maxlength="300"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="customerNote">ORDER NOTE (OPTIONAL)</label>
+          <textarea id="customerNote" placeholder="Extra pepper, no pepper, etc." maxlength="300"></textarea>
+        </div>
+
+        <button class="checkout-btn" type="submit">
+          <i class="fa-brands fa-whatsapp" style="font-size:19px"></i>
+          SEND ORDER ON WHATSAPP
+        </button>
+
+        <p class="checkout-note">
+          Your order will be sent directly to Yahuza Suya Spot on WhatsApp.
+          Confirm your order and delivery arrangements with the owner.
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+const OWNER_WHATSAPP = "2348023532694";
+const SERVICE_CHARGE = 500;
+
+const menu = [
+  {
+    id:1,
+    name:"Chicken Part",
+    price:4000,
+    description:"Delicious, juicy and freshly grilled chicken.",
+    tag:"Customer Favourite",
+    image:"https://images.unsplash.com/photo-1532634896-26909d0d4b3b?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:2,
+    name:"Beef Stick",
+    price:2000,
+    description:"Tender beef grilled with authentic suya spices.",
+    tag:"Classic Suya",
+    image:"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:3,
+    name:"Kidney Stick",
+    price:2000,
+    description:"Well-seasoned kidney, grilled to perfection.",
+    tag:"Fresh Grill",
+    image:"https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:4,
+    name:"Gizzard Stick",
+    price:2000,
+    description:"Tasty, spicy and perfectly grilled gizzard.",
+    tag:"Spicy Choice",
+    image:"https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:5,
+    name:"Liver Stick",
+    price:2000,
+    description:"Delicious liver with that authentic suya taste.",
+    tag:"Grill Special",
+    image:"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:6,
+    name:"Masa",
+    price:500,
+    description:"Soft, tasty and freshly prepared Nigerian masa.",
+    tag:"Local Favourite",
+    image:"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:7,
+    name:"Kilishi (Dry Meat) Pack",
+    price:4000,
+    description:"Traditional Nigerian dried meat, packed with flavour.",
+    tag:"Traditional",
+    image:"https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:8,
+    name:"Dambun Mana (Shredded Beef)",
+    price:3000,
+    description:"Delicious traditional shredded beef delicacy.",
+    tag:"Local Special",
+    image:"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    id:9,
+    name:"Dambun Kaza (Shredded Chicken)",
+    price:3000,
+    description:"Tasty shredded chicken, seasoned with flavour.",
+    tag:"Special Choice",
+    image:"https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80"
+  }
+];
+
+const quantities = {};
+const cart = {};
+
+menu.forEach(item => quantities[item.id] = 1);
+
+const money = amount => "₦" + amount.toLocaleString("en-NG");
+
+function renderMenu(filter = "") {
+  const grid = document.getElementById("menuGrid");
+  grid.innerHTML = "";
+
+  const filtered = menu.filter(item =>
+    item.name.toLowerCase().includes(filter.toLowerCase())
+  );
+
+  document.getElementById("menuCount").textContent =
+    String(filtered.length).padStart(2,"0") + " ITEMS";
+
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="no-results" style="display:block">No menu items found. Try another search.</div>';
+    return;
+  }
+
+  filtered.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "food-card";
+
+    const image = document.createElement("div");
+    image.className = "food-image";
+
+    const img = document.createElement("img");
+    img.src = item.image;
+    img.alt = item.name;
+    img.loading = "lazy";
+    img.onerror = function() {
+      this.style.display = "none";
+      image.style.background = "linear-gradient(135deg,#472215,#170c07)";
+    };
+
+    const tag = document.createElement("span");
+    tag.className = "food-tag";
+    tag.textContent = item.tag;
+    image.append(img,tag);
+
+    const info = document.createElement("div");
+    info.className = "food-info";
+
+    const title = document.createElement("h3");
+    title.textContent = item.name;
+
+    const description = document.createElement("p");
+    description.textContent = item.description;
+
+    const bottom = document.createElement("div");
+    bottom.className = "food-bottom";
+
+    const price = document.createElement("div");
+    price.className = "price";
+    price.textContent = money(item.price);
+
+    const qty = document.createElement("div");
+    qty.className = "qty-control";
+
+    const minus = document.createElement("button");
+    minus.type = "button";
+    minus.textContent = "−";
+    minus.setAttribute("aria-label","Decrease quantity");
+    minus.onclick = () => changeQuantity(item.id,-1);
+
+    const number = document.createElement("span");
+    number.id = "qty-" + item.id;
+    number.textContent = quantities[item.id];
+
+    const plus = document.createElement("button");
+    plus.type = "button";
+    plus.textContent = "+";
+    plus.setAttribute("aria-label","Increase quantity");
+    plus.onclick = () => changeQuantity(item.id,1);
+
+    qty.append(minus,number,plus);
+    bottom.append(price,qty);
+
+    const add = document.createElement("button");
+    add.className = "add-btn";
+    add.type = "button";
+    add.innerHTML = '<i class="fa-solid fa-plus"></i> ADD TO ORDER';
+    add.onclick = () => addToCart(item.id);
+
+    info.append(title,description,bottom,add);
+    card.append(image,info);
+    grid.append(card);
+  });
+}
+
+function changeQuantity(id,change) {
+  quantities[id] = Math.max(1,Math.min(99,quantities[id]+change));
+  const el = document.getElementById("qty-"+id);
+  if(el) el.textContent = quantities[id];
+}
+
+function addToCart(id) {
+  if(!cart[id]) cart[id] = 0;
+  cart[id] = Math.min(99,cart[id]+quantities[id]);
+  quantities[id] = 1;
+
+  const el = document.getElementById("qty-"+id);
+  if(el) el.textContent = 1;
+
+  updateCart();
+  showToast("Added to your order!");
+}
+
+function updateCart() {
+  const entries = Object.entries(cart).filter(([id,qty]) => qty > 0);
+  const totalItems = entries.reduce((sum,[id,qty]) => sum+qty,0);
+  const subtotal = entries.reduce((sum,[id,qty]) => {
+    const item = menu.find(x=>x.id===Number(id));
+    return sum + item.price*qty;
+  },0);
+
+  const grandTotal = totalItems ? subtotal+SERVICE_CHARGE : 0;
+
+  document.getElementById("cartCount").textContent =
+    totalItems + (totalItems===1 ? " item added" : " items added");
+
+  document.getElementById("cartTotal").textContent = money(grandTotal);
+
+  renderCartContents(entries,subtotal,grandTotal);
+}
+
+function renderCartContents(entries,subtotal,grandTotal) {
+  const container = document.getElementById("cartContents");
+
+  if(!entries.length) {
+    container.innerHTML = `
+      <div class="empty-cart">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <h3>Your cart is empty</h3>
+        <p>Add some delicious suya to get started!</p>
+        <button class="btn btn-primary" style="margin-top:18px" onclick="closeCart()">Explore Menu</button>
+      </div>`;
+    document.getElementById("checkoutArea").style.display = "none";
+    return;
+  }
+
+  document.getElementById("checkoutArea").style.display = "block";
+
+  container.innerHTML = `
+    <div class="cart-items">
+      ${entries.map(([id,qty]) => {
+        const item = menu.find(x=>x.id===Number(id));
+        return `
+          <div class="cart-item">
+            <div>
+              <h4>${escapeHTML(item.name)}</h4>
+              <small>${money(item.price)} each</small>
+            </div>
+            <div class="cart-item-right">
+              <button type="button" onclick="updateItemQty(${id},-1)" aria-label="Decrease">−</button>
+              <span style="font-size:12px;font-weight:800">${qty}</span>
+              <button type="button" onclick="updateItemQty(${id},1)" aria-label="Increase">+</button>
+              <strong>${money(item.price*qty)}</strong>
+            </div>
+          </div>`;
+      }).join("")}
+    </div>
+
+    <div class="summary">
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <strong>${money(subtotal)}</strong>
+      </div>
+      <div class="summary-line service">
+        <span>Service Charge</span>
+        <strong>${money(SERVICE_CHARGE)}</strong>
+      </div>
+      <div class="summary-line total">
+        <span>Grand Total</span>
+        <strong>${money(grandTotal)}</strong>
+      </div>
+    </div>`;
+}
+
+function updateItemQty(id,change) {
+  cart[id] = (cart[id] || 0)+change;
+  if(cart[id] <= 0) delete cart[id];
+  updateCart();
+}
+
+function openCart() {
+  updateCart();
+  document.getElementById("overlay").classList.add("show");
+  document.body.style.overflow = "hidden";
+}
+
+function closeCart() {
+  document.getElementById("overlay").classList.remove("show");
+  document.body.style.overflow = "";
+}
+
+function outsideClose(event) {
+  if(event.target.id==="overlay") closeCart();
+}
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(window.toastTimeout);
+  window.toastTimeout = setTimeout(()=>toast.classList.remove("show"),2200);
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g,char => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+  })[char]);
+}
+
+document.getElementById("checkoutForm").addEventListener("submit",function(event) {
+  event.preventDefault();
+
+  const entries = Object.entries(cart).filter(([id,qty])=>qty>0);
+
+  if(!entries.length) {
+    showToast("Please add items to your order.");
+    return;
+  }
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const address = document.getElementById("customerAddress").value.trim();
+  const note = document.getElementById("customerNote").value.trim();
+
+  if(!name || !phone || !address) {
+    showToast("Please complete your delivery details.");
+    return;
+  }
+
+  const phoneDigits = phone.replace(/[\s()+-]/g,"");
+  if(!/^\d{7,15}$/.test(phoneDigits)) {
+    showToast("Please enter a valid phone number.");
+    return;
+  }
+
+  let subtotal = 0;
+  let totalItems = 0;
+
+  const orderLines = entries.map(([id,qty])=>{
+    const item = menu.find(x=>x.id===Number(id));
+    subtotal += item.price*qty;
+    totalItems += qty;
+    return `${qty}x ${item.name} - ${money(item.price*qty)}`;
+  });
+
+  const grandTotal = subtotal+SERVICE_CHARGE;
+
+  const message = [
+    "Hello Yahuza Suya Spot! I want to place an order:",
+    "",
+    ...orderLines,
+    "",
+    `Total Items: ${totalItems}`,
+    `Subtotal: ${money(subtotal)}`,
+    `Service Charge: ${money(SERVICE_CHARGE)}`,
+    `Grand Total: ${money(grandTotal)}`,
+    "",
+    "CUSTOMER DETAILS",
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    `Delivery Address: ${address}`,
+    `Note: ${note || "None"}`,
+    "",
+    "Please confirm my order and delivery arrangements. Thank you!"
+  ].join("\n");
+
+  const whatsappURL =
+    "https://wa.me/"+OWNER_WHATSAPP+"?text="+encodeURIComponent(message);
+
+  window.open(whatsappURL,"_blank");
+
+  showToast("Opening WhatsApp...");
+});
+
+document.getElementById("search").addEventListener("input",function() {
+  renderMenu(this.value);
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+renderMenu();
+updateCart();
+</script>
+</body>
+</html>
